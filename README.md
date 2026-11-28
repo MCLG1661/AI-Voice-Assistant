@@ -11,7 +11,7 @@
 ![DIO](https://img.shields.io/badge/DIO-Bradesco%20GenAI-5A0FC8)
 ![Status](https://img.shields.io/badge/Status-Concluído-brightgreen)
 
-## English overview
+## English Overview
 
 An educational Python prototype for a turn-based voice assistant. It connects Whisper speech recognition, OpenAI language model responses, and gTTS speech synthesis to demonstrate the stages of a conversational audio pipeline.
 
