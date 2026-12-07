@@ -9,7 +9,7 @@
 ![Google Colab](https://img.shields.io/badge/Google-Colab-F9AB00?logo=googlecolab&logoColor=white)
 ![Voice AI](https://img.shields.io/badge/AI-Voice%20Assistant-8A2BE2)
 ![DIO](https://img.shields.io/badge/DIO-Bradesco%20GenAI-5A0FC8)
-![Status](https://img.shields.io/badge/Status-Concluído-brightgreen)
+![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen)
 
 ## English Overview
 
