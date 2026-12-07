@@ -2,14 +2,14 @@
 
 > Assistente conversacional por voz que integra **Speech-to-Text, Inteligência Artificial Generativa e Text-to-Speech** utilizando Python, Whisper, OpenAI e gTTS.
 
-![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-Generative%20AI-412991?logo=openai&logoColor=white)
-![Whisper](https://img.shields.io/badge/Whisper-Speech--to--Text-412991?logo=openai&logoColor=white)
-![gTTS](https://img.shields.io/badge/gTTS-Text--to--Speech-4285F4?logo=google&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google-Colab-F9AB00?logo=googlecolab&logoColor=white)
-![Voice AI](https://img.shields.io/badge/AI-Voice%20Assistant-8A2BE2)
-![DIO](https://img.shields.io/badge/DIO-Bradesco%20GenAI-5A0FC8)
-![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen)
+![Python](docs/badges/badge-f2e2f4c51980f696b26f.svg)
+![OpenAI](docs/badges/badge-784b130e3015124e046f.svg)
+![Whisper](docs/badges/badge-b5b5a8330efb5c064e01.svg)
+![gTTS](docs/badges/badge-39807115f95feeaca537.svg)
+![Google Colab](docs/badges/badge-6177a29782575f0c7d9f.svg)
+![Voice AI](docs/badges/badge-aca8d8be8b3f9dda6b27.svg)
+![DIO](docs/badges/badge-3dd1817b8e845dc0bdf6.svg)
+![Status](docs/badges/badge-f425255b8a6a09cd9372.svg)
 
 ## English Overview
 
